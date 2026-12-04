@@ -1,7 +1,7 @@
 // Auto-generated companyActivities.js (산학협력활동)
 window.companyActivitiesMeta = {
-  "generatedAt": "2026-11-23",
-  "excelFile": "가족회사 산학협력활동(261123).xlsx",
+  "generatedAt": "2026-12-04",
+  "excelFile": "가족회사 산학협력활동(261204).xlsx",
   "columnsDetected": {
     "bizNo": "사업자등록번호",
     "certNo": "인증서 번호",
@@ -15,8 +15,8 @@ window.companyActivitiesMeta = {
     "evidenceUrl": "증빙자료",
     "note": "기타"
   },
-  "matchedCompanies": 128,
-  "totalActivities": 247
+  "matchedCompanies": 160,
+  "totalActivities": 332
 };
 
 window.companyActivitiesByBizNo = {
@@ -486,6 +486,32 @@ window.companyActivitiesByBizNo = {
       "source": {
         "excelRow": 230
       }
+    },
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "김은혜 책임(1인)",
+      "source": {
+        "excelRow": 302
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "type": "재직자교육",
+      "title": "하반기 가족회사 재직자 대상 AI 교육(고급)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "참석자 서명록",
+      "note": "임규성, 최재명(2인)",
+      "source": {
+        "excelRow": 332
+      }
     }
   ],
   "1588601321": [
@@ -558,6 +584,19 @@ window.companyActivitiesByBizNo = {
       "note": "김덕호 대표이사(1인)",
       "source": {
         "excelRow": 215
+      }
+    },
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "김진호 이사(1인)",
+      "source": {
+        "excelRow": 315
       }
     }
   ],
@@ -737,6 +776,19 @@ window.companyActivitiesByBizNo = {
       "note": "이선영 대리(1인)",
       "source": {
         "excelRow": 225
+      }
+    },
+    {
+      "date": "2026-09-30",
+      "type": "재직자교육",
+      "title": "하반기 가족회사 재직자 대상 AI 교육(초급)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "김지윤(1인)",
+      "source": {
+        "excelRow": 294
       }
     }
   ],
@@ -1151,6 +1203,19 @@ window.companyActivitiesByBizNo = {
       "source": {
         "excelRow": 240
       }
+    },
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "이재성 대표이사(1인)",
+      "source": {
+        "excelRow": 299
+      }
     }
   ],
   "4938702900": [
@@ -1246,6 +1311,45 @@ window.companyActivitiesByBizNo = {
       "note": "박종태 대표(1인)",
       "source": {
         "excelRow": 208
+      }
+    },
+    {
+      "date": "2026-09-11",
+      "type": "세미나",
+      "title": "로봇 융합기술 세미나",
+      "result": "로봇 융합기술 세미나 참여",
+      "dept": "산학협력팀",
+      "owner": "최다희",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "박종태 대표이사(1인)",
+      "source": {
+        "excelRow": 283
+      }
+    },
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "이응한 이사(1인)",
+      "source": {
+        "excelRow": 312
+      }
+    },
+    {
+      "date": "2026-10-26",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(3차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11960",
+      "note": "박근혁 대리, 이응한 이사(2인)",
+      "source": {
+        "excelRow": 321
       }
     }
   ],
@@ -1378,6 +1482,19 @@ window.companyActivitiesByBizNo = {
       "source": {
         "excelRow": 211
       }
+    },
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "현봉수 연구이사(1인)",
+      "source": {
+        "excelRow": 303
+      }
     }
   ],
   "1228182903": [
@@ -1431,6 +1548,19 @@ window.companyActivitiesByBizNo = {
       "note": "이해광 수석(1인)",
       "source": {
         "excelRow": 198
+      }
+    },
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "이해광 수석(1인)",
+      "source": {
+        "excelRow": 308
       }
     }
   ],
@@ -1512,6 +1642,45 @@ window.companyActivitiesByBizNo = {
       "source": {
         "excelRow": 227
       }
+    },
+    {
+      "date": "2026-09-30",
+      "type": "재직자교육",
+      "title": "하반기 가족회사 재직자 대상 AI 교육(초급)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "남승철(1인)",
+      "source": {
+        "excelRow": 296
+      }
+    },
+    {
+      "date": "2026-10-26",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(3차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11960",
+      "note": "오문환 상무(1인)",
+      "source": {
+        "excelRow": 322
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "type": "재직자교육",
+      "title": "하반기 가족회사 재직자 대상 AI 교육(고급)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "참석자 서명록",
+      "note": "김태호, 남승철(2인)",
+      "source": {
+        "excelRow": 331
+      }
     }
   ],
   "1318609371": [
@@ -1539,6 +1708,19 @@ window.companyActivitiesByBizNo = {
       "note": "유길상 상무(1인)",
       "source": {
         "excelRow": 210
+      }
+    },
+    {
+      "date": "2026-09-11",
+      "type": "세미나",
+      "title": "로봇 융합기술 세미나",
+      "result": "로봇 융합기술 세미나 참여",
+      "dept": "산학협력팀",
+      "owner": "최다희",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "김태민 부장(1인)",
+      "source": {
+        "excelRow": 280
       }
     }
   ],
@@ -1595,6 +1777,19 @@ window.companyActivitiesByBizNo = {
       "note": "김보연 대리(1인)",
       "source": {
         "excelRow": 112
+      }
+    },
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "김보연 대리(1인)",
+      "source": {
+        "excelRow": 273
       }
     }
   ],
@@ -1688,6 +1883,45 @@ window.companyActivitiesByBizNo = {
       "source": {
         "excelRow": 239
       }
+    },
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "김춘식 대표이사(1인)",
+      "source": {
+        "excelRow": 274
+      }
+    },
+    {
+      "date": "2026-09-11",
+      "type": "세미나",
+      "title": "로봇 융합기술 세미나",
+      "result": "로봇 융합기술 세미나 참여",
+      "dept": "산학협력팀",
+      "owner": "최다희",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "오학성 연구위원(1인)",
+      "source": {
+        "excelRow": 287
+      }
+    },
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "오학성 연구위원(1인)",
+      "source": {
+        "excelRow": 298
+      }
     }
   ],
   "6668601948": [
@@ -1715,6 +1949,19 @@ window.companyActivitiesByBizNo = {
       "note": "김우철 대표(1인)",
       "source": {
         "excelRow": 197
+      }
+    },
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "김우철 대표(1인)",
+      "source": {
+        "excelRow": 314
       }
     }
   ],
@@ -1830,6 +2077,19 @@ window.companyActivitiesByBizNo = {
       "source": {
         "excelRow": 202
       }
+    },
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "김은주 대표(1인)",
+      "source": {
+        "excelRow": 309
+      }
     }
   ],
   "2208113641": [
@@ -1899,6 +2159,19 @@ window.companyActivitiesByBizNo = {
       "source": {
         "excelRow": 123
       }
+    },
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "강수민 대표이사(1인)",
+      "source": {
+        "excelRow": 271
+      }
     }
   ],
   "1088121555": [
@@ -1942,6 +2215,19 @@ window.companyActivitiesByBizNo = {
       "source": {
         "excelRow": 206
       }
+    },
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "방근석 부장(1인)",
+      "source": {
+        "excelRow": 307
+      }
     }
   ],
   "1228199705": [
@@ -1972,6 +2258,45 @@ window.companyActivitiesByBizNo = {
       "source": {
         "excelRow": 79
       }
+    },
+    {
+      "date": "2026-06-23",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 유료 교육",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-7705",
+      "note": "예진년 부회장(1인)",
+      "source": {
+        "excelRow": 254
+      }
+    },
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "예진년 대표(1인)",
+      "source": {
+        "excelRow": 278
+      }
+    },
+    {
+      "date": "2026-10-26",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(3차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11960",
+      "note": "이주현 대리(1인)",
+      "source": {
+        "excelRow": 327
+      }
     }
   ],
   "1318636223": [
@@ -1986,6 +2311,19 @@ window.companyActivitiesByBizNo = {
       "note": "박진수",
       "source": {
         "excelRow": 80
+      }
+    },
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "박진수 대표이사(1인)",
+      "source": {
+        "excelRow": 276
       }
     }
   ],
@@ -2055,6 +2393,19 @@ window.companyActivitiesByBizNo = {
       "note": "송인건 이사(1인)",
       "source": {
         "excelRow": 245
+      }
+    },
+    {
+      "date": "2026-09-11",
+      "type": "세미나",
+      "title": "로봇 융합기술 세미나",
+      "result": "로봇 융합기술 세미나 참여",
+      "dept": "산학협력팀",
+      "owner": "최다희",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "송인건 이사, 한인철 상무이사(2인)",
+      "source": {
+        "excelRow": 286
       }
     }
   ],
@@ -2325,6 +2676,19 @@ window.companyActivitiesByBizNo = {
       "note": "정지윤 실장, 정은정 팀장(2인)",
       "source": {
         "excelRow": 105
+      }
+    },
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "정은정 팀장(1인)",
+      "source": {
+        "excelRow": 310
       }
     }
   ],
@@ -2665,6 +3029,32 @@ window.companyActivitiesByBizNo = {
       "source": {
         "excelRow": 243
       }
+    },
+    {
+      "date": "2026-06-23",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 유료 교육",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-7705",
+      "note": "권대영 상무(1인)",
+      "source": {
+        "excelRow": 257
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "type": "재직자교육",
+      "title": "하반기 가족회사 재직자 대상 AI 교육(고급)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "참석자 서명록",
+      "note": "양종국(1인)",
+      "source": {
+        "excelRow": 330
+      }
     }
   ],
   "1608801240": [
@@ -2798,6 +3188,19 @@ window.companyActivitiesByBizNo = {
       "source": {
         "excelRow": 145
       }
+    },
+    {
+      "date": "2026-06-23",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 유료 교육",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-7705",
+      "note": "김주원 대리, 이준호 차장(2인)",
+      "source": {
+        "excelRow": 253
+      }
     }
   ],
   "1138143191": [
@@ -2854,6 +3257,19 @@ window.companyActivitiesByBizNo = {
       "source": {
         "excelRow": 152
       }
+    },
+    {
+      "date": "2026-09-11",
+      "type": "세미나",
+      "title": "로봇 융합기술 세미나",
+      "result": "로봇 융합기술 세미나 참여",
+      "dept": "산학협력팀",
+      "owner": "최다희",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "김영현 대표(1인)",
+      "source": {
+        "excelRow": 279
+      }
     }
   ],
   "1238139826": [
@@ -2907,6 +3323,19 @@ window.companyActivitiesByBizNo = {
       "note": "장응하 전무(1인)",
       "source": {
         "excelRow": 213
+      }
+    },
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "박찬양 책임매니저(1인)",
+      "source": {
+        "excelRow": 301
       }
     }
   ],
@@ -3014,6 +3443,45 @@ window.companyActivitiesByBizNo = {
       "note": "손진수 연구원, 한지훈 책임연구원(2인)",
       "source": {
         "excelRow": 241
+      }
+    },
+    {
+      "date": "2026-09-11",
+      "type": "세미나",
+      "title": "로봇 융합기술 세미나",
+      "result": "로봇 융합기술 세미나 참여",
+      "dept": "산학협력팀",
+      "owner": "최다희",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "송승철 사장(1인)",
+      "source": {
+        "excelRow": 285
+      }
+    },
+    {
+      "date": "2026-09-30",
+      "type": "재직자교육",
+      "title": "하반기 가족회사 재직자 대상 AI 교육(초급)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "박동혁, 김상현(2인)",
+      "source": {
+        "excelRow": 295
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "type": "재직자교육",
+      "title": "하반기 가족회사 재직자 대상 AI 교육(고급)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "참석자 서명록",
+      "note": "박동혁, 김상현(2인)",
+      "source": {
+        "excelRow": 329
       }
     }
   ],
@@ -3180,6 +3648,19 @@ window.companyActivitiesByBizNo = {
       "source": {
         "excelRow": 183
       }
+    },
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "서준희 부장(1인)",
+      "source": {
+        "excelRow": 300
+      }
     }
   ],
   "8272601291": [
@@ -3313,6 +3794,19 @@ window.companyActivitiesByBizNo = {
       "source": {
         "excelRow": 209
       }
+    },
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "류형준 대표(1인)",
+      "source": {
+        "excelRow": 313
+      }
     }
   ],
   "1368118924": [
@@ -3327,6 +3821,19 @@ window.companyActivitiesByBizNo = {
       "note": "김준태 부사장, 심승찬 이사(2인)",
       "source": {
         "excelRow": 212
+      }
+    },
+    {
+      "date": "2026-09-11",
+      "type": "세미나",
+      "title": "로봇 융합기술 세미나",
+      "result": "로봇 융합기술 세미나 참여",
+      "dept": "산학협력팀",
+      "owner": "최다희",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "전승우 대리(1인)",
+      "source": {
+        "excelRow": 289
       }
     }
   ],
@@ -3368,6 +3875,19 @@ window.companyActivitiesByBizNo = {
       "note": "황현지 주임, 김재연 과장(2인)",
       "source": {
         "excelRow": 242
+      }
+    },
+    {
+      "date": "2026-10-26",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(3차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11960",
+      "note": "강민정 부사장, 김재연 과장(2인)",
+      "source": {
+        "excelRow": 323
       }
     }
   ],
@@ -3437,6 +3957,655 @@ window.companyActivitiesByBizNo = {
       "note": "이선구 대리(1인)",
       "source": {
         "excelRow": 247
+      }
+    },
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "안재화 대표이사(1인)",
+      "source": {
+        "excelRow": 277
+      }
+    },
+    {
+      "date": "2026-10-26",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(3차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11960",
+      "note": "안재화 대표이사, 이선구 대리(2인)",
+      "source": {
+        "excelRow": 326
+      }
+    }
+  ],
+  "1378151834": [
+    {
+      "date": "2026-06-23",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 유료 교육",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-7705",
+      "note": "한상담 회장, 구근한 부사장(2인)",
+      "source": {
+        "excelRow": 249
+      }
+    },
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "구근한 부사장, 한선영 부장(2인)",
+      "source": {
+        "excelRow": 260
+      }
+    },
+    {
+      "date": "2026-10-26",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(3차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11960",
+      "note": "구근한 부사장, 한상담 대표이사(2인)",
+      "source": {
+        "excelRow": 324
+      }
+    }
+  ],
+  "1078152512": [
+    {
+      "date": "2026-06-23",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 유료 교육",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-7705",
+      "note": "김진성 부장(1인)",
+      "source": {
+        "excelRow": 250
+      }
+    }
+  ],
+  "1218150349": [
+    {
+      "date": "2026-06-23",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 유료 교육",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-7705",
+      "note": "박광희 대표이사(1인)",
+      "source": {
+        "excelRow": 251
+      }
+    }
+  ],
+  "1228196727": [
+    {
+      "date": "2026-06-23",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 유료 교육",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-7705",
+      "note": "한재용 본부장(1인)",
+      "source": {
+        "excelRow": 252
+      }
+    }
+  ],
+  "1218128681": [
+    {
+      "date": "2026-06-23",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 유료 교육",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-7705",
+      "note": "김효길 기획실장(1인)",
+      "source": {
+        "excelRow": 255
+      }
+    },
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "김효길 기획실장(1인)",
+      "source": {
+        "excelRow": 264
+      }
+    },
+    {
+      "date": "2026-10-26",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(3차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11960",
+      "note": "김효길 기획실장(1인)",
+      "source": {
+        "excelRow": 320
+      }
+    }
+  ],
+  "4528700556": [
+    {
+      "date": "2026-06-23",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 유료 교육",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-7705",
+      "note": "나병건 대표(1인)",
+      "source": {
+        "excelRow": 256
+      }
+    },
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "나병건 대표(1인)",
+      "source": {
+        "excelRow": 275
+      }
+    }
+  ],
+  "5048173775": [
+    {
+      "date": "2026-06-23",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 유료 교육",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-7705",
+      "note": "김보성 이사, 박근영 상임부회장(2인)",
+      "source": {
+        "excelRow": 258
+      }
+    },
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "김류우 이사(1인)",
+      "source": {
+        "excelRow": 262
+      }
+    },
+    {
+      "date": "2026-10-26",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(3차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11960",
+      "note": "김류우 이사, 김보성 이사, 박근영 대표이사(3인)",
+      "source": {
+        "excelRow": 318
+      }
+    }
+  ],
+  "1318190799": [
+    {
+      "date": "2026-06-23",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 유료 교육",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-7705",
+      "note": "박성찬 책임, 이규진 주임(2인)",
+      "source": {
+        "excelRow": 259
+      }
+    },
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "김상원 CFO, 이규진 주임(2인)",
+      "source": {
+        "excelRow": 263
+      }
+    }
+  ],
+  "1398124653": [
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "김동준 이사(1인)",
+      "source": {
+        "excelRow": 261
+      }
+    }
+  ],
+  "1318177928": [
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "박진영 대표이사(1인)",
+      "source": {
+        "excelRow": 265
+      }
+    }
+  ],
+  "1318170605": [
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "변영관 수석, 이금필 이사(2인)",
+      "source": {
+        "excelRow": 266
+      }
+    }
+  ],
+  "1318657397": [
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "서동진 공동대표(1인)",
+      "source": {
+        "excelRow": 267
+      }
+    }
+  ],
+  "4038148385": [
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "서종현 대표이사(1인)",
+      "source": {
+        "excelRow": 268
+      }
+    }
+  ],
+  "1300255173": [
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "이진우 과장(1인)",
+      "source": {
+        "excelRow": 269
+      }
+    }
+  ],
+  "1378134738": [
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "최보선 관리팀장, 최지혜 총괄팀장(2인)",
+      "source": {
+        "excelRow": 270
+      }
+    }
+  ],
+  "1318614914": [
+    {
+      "date": "2026-08-19",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(2차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-9715",
+      "note": "김민호 과장, 김태화 대표이사(2인)",
+      "source": {
+        "excelRow": 272
+      }
+    },
+    {
+      "date": "2026-10-26",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(3차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11960",
+      "note": "김민규 대리, 김민호 대리(2인)",
+      "source": {
+        "excelRow": 325
+      }
+    }
+  ],
+  "7798702935": [
+    {
+      "date": "2026-09-11",
+      "type": "세미나",
+      "title": "로봇 융합기술 세미나",
+      "result": "로봇 융합기술 세미나 참여",
+      "dept": "산학협력팀",
+      "owner": "최다희",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "노진호 선임(1인)",
+      "source": {
+        "excelRow": 281
+      }
+    }
+  ],
+  "1138193236": [
+    {
+      "date": "2026-09-11",
+      "type": "세미나",
+      "title": "로봇 융합기술 세미나",
+      "result": "로봇 융합기술 세미나 참여",
+      "dept": "산학협력팀",
+      "owner": "최다희",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "박성우 연구원, 이수정 연구원, 홍선표 연구소장(3인)",
+      "source": {
+        "excelRow": 282
+      }
+    }
+  ],
+  "1318155486": [
+    {
+      "date": "2026-09-11",
+      "type": "세미나",
+      "title": "로봇 융합기술 세미나",
+      "result": "로봇 융합기술 세미나 참여",
+      "dept": "산학협력팀",
+      "owner": "최다희",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "송봉기 상무(1인)",
+      "source": {
+        "excelRow": 284
+      }
+    }
+  ],
+  "7178802216": [
+    {
+      "date": "2026-09-11",
+      "type": "세미나",
+      "title": "로봇 융합기술 세미나",
+      "result": "로봇 융합기술 세미나 참여",
+      "dept": "산학협력팀",
+      "owner": "최다희",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "이찬희 이사(1인)",
+      "source": {
+        "excelRow": 288
+      }
+    }
+  ],
+  "1318191497": [
+    {
+      "date": "2026-09-11",
+      "type": "세미나",
+      "title": "로봇 융합기술 세미나",
+      "result": "로봇 융합기술 세미나 참여",
+      "dept": "산학협력팀",
+      "owner": "최다희",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "조종환 대표(1인)",
+      "source": {
+        "excelRow": 290
+      }
+    }
+  ],
+  "1398118660": [
+    {
+      "date": "2026-09-11",
+      "type": "세미나",
+      "title": "로봇 융합기술 세미나",
+      "result": "로봇 융합기술 세미나 참여",
+      "dept": "산학협력팀",
+      "owner": "최다희",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "전종훈 대표(1인)",
+      "source": {
+        "excelRow": 291
+      }
+    }
+  ],
+  "7328601599": [
+    {
+      "date": "2026-09-11",
+      "type": "세미나",
+      "title": "로봇 융합기술 세미나",
+      "result": "로봇 융합기술 세미나 참여",
+      "dept": "산학협력팀",
+      "owner": "최다희",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "박진용 이사(1인)",
+      "source": {
+        "excelRow": 292
+      }
+    },
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "박진용 사업이사, 예충희 영업이사(2인)",
+      "source": {
+        "excelRow": 317
+      }
+    }
+  ],
+  "1218603894": [
+    {
+      "date": "2026-09-11",
+      "type": "세미나",
+      "title": "로봇 융합기술 세미나",
+      "result": "로봇 융합기술 세미나 참여",
+      "dept": "산학협력팀",
+      "owner": "최다희",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "신재혁 대표(1인)",
+      "source": {
+        "excelRow": 293
+      }
+    }
+  ],
+  "1098114912": [
+    {
+      "date": "2026-09-30",
+      "type": "재직자교육",
+      "title": "하반기 가족회사 재직자 대상 AI 교육(초급)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-10325",
+      "note": "김동규, 김용원, 원대한, 이상호, 소정석, 김평석, 최지영, 김은혜, 박영창, 윤석진, 이규희, 마해인, 김태완, 김성호, 윤성락, 이현서, 최지은, 정성호(18인)",
+      "source": {
+        "excelRow": 297
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "type": "재직자교육",
+      "title": "하반기 가족회사 재직자 대상 AI 교육(고급)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "참석자 서명록",
+      "note": "홍석현, 김현진, 이상호, 소정석, 박영창, 김은혜, 마해인, 김태완, 김나영, 박주리, 윤성락, 성민권, 김성호(13인)",
+      "source": {
+        "excelRow": 333
+      }
+    }
+  ],
+  "5598703679": [
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "김완용 대표(1인)",
+      "source": {
+        "excelRow": 304
+      }
+    }
+  ],
+  "2241287829": [
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "정회수 팀장(1인)",
+      "source": {
+        "excelRow": 305
+      }
+    }
+  ],
+  "3758103685": [
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "조재용 책임연구원(1인)",
+      "source": {
+        "excelRow": 306
+      }
+    }
+  ],
+  "1378638739": [
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "박용범 연구소장(1인)",
+      "source": {
+        "excelRow": 311
+      }
+    }
+  ],
+  "7468102383": [
+    {
+      "date": "2026-10-14",
+      "type": "간담회",
+      "title": "제5차 유료 가족회사 간담회",
+      "result": "산학협력 교류 및 네트워킹",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11566",
+      "note": "박충묵 대표(1인)",
+      "source": {
+        "excelRow": 316
+      }
+    }
+  ],
+  "1078626265": [
+    {
+      "date": "2026-10-26",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(3차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11960",
+      "note": "김은주 과장, 평봉삼 과장(2인)",
+      "source": {
+        "excelRow": 319
+      }
+    }
+  ],
+  "1318176268": [
+    {
+      "date": "2026-10-26",
+      "type": "재직자교육",
+      "title": "인천비전기업협회 CEO 생성형 AI 실무 활용 교육(3차)",
+      "result": "AI 실무 활용 교육 참여",
+      "dept": "산학협력팀",
+      "owner": "윤진영",
+      "evidenceUrl": "산학협력단-11960",
+      "note": "허성호 대표이사(1인)",
+      "source": {
+        "excelRow": 328
       }
     }
   ]
